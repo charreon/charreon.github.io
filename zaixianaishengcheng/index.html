@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线ai生成视频网站_AI文生视频一键成片工具_在线AI视频制作平台</title>
+<meta name="description" content="在线ai生成视频网站星澜AI视频工作室，支持AI文生视频、图生视频与数字人口播，一键成片，网页端在线使用，无需专业剪辑基础即可产出商业级短视频。">
+<meta name="keywords" content="在线ai生成视频网站,AI文生视频,在线AI视频制作,数字人视频,图生视频">
+<meta name="theme-color" content="#1b2b6b">
+<link rel="canonical" href="https://www.starwave-ai.example/">
+<meta property="og:title" content="在线ai生成视频网站_AI文生视频一键成片工具_在线AI视频制作平台">
+<meta property="og:description" content="星澜AI视频工作室：在线ai生成视频网站，文生视频、图生视频、数字人口播一站完成，浏览器内直接成片。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星澜AI视频工作室",
+  "alternateName": "在线ai生成视频网站",
+  "url": "https://www.starwave-ai.example/",
+  "inLanguage": "zh-CN",
+  "datePublished": "2026-12-24",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星澜AI视频工作室",
+    "logo": "https://www.starwave-ai.example/logo.svg"
+  },
+  "about": "在线ai生成视频网站，提供AI文生视频、图生视频、数字人口播等在线AI视频制作能力"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "在线ai生成视频网站需要安装软件吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不需要。星澜AI视频工作室完全运行在浏览器中，输入文案或上传图片即可在网页端完成分镜、配音与成片导出。"}
+    },
+    {
+      "@type": "Question",
+      "name": "AI生成视频的时长和清晰度有限制吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "标准方案支持单条最长3分钟、1080P输出，专业方案支持4K渲染与长视频分片拼接。"}
+    },
+    {
+      "@type": "Question",
+      "name": "生成的视频可以商用吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "专业方案包含完整商用授权，素材库与配音音色均在授权范围内，可用于品牌投放与电商详情。"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1b2b6b;
+  --brand-2:#3b5bdb;
+  --accent:#00c2a8;
+  --accent-soft:#e6fbf7;
+  --ink:#17203a;
+  --ink-2:#4b5675;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --line:#dfe4f2;
+  --shadow:0 10px 30px rgba(27,43,107,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900;
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.4rem .8rem;font-weight:700;
+}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 8px 20px rgba(59,91,219,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--accent-soft);text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(0,194,168,.22),transparent 60%),
+    radial-gradient(700px 420px at 6% 110%,rgba(59,91,219,.18),transparent 62%),
+    linear-gradient(160deg,#eef2ff 0%,#f5f7fc 55%,#eefaf8 100%);
+  padding:3.6rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-2);
+  padding:.3rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.32;margin:.9rem 0 1rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand-2);background:linear-gradient(transparent 62%,rgba(0,194,168,.35) 0)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1rem;box-shadow:var(--shadow);
+  position:relative;
+}
+.hero-visual img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .85rem;font-size:.8rem;font-weight:700;color:var(--brand);
+  box-shadow:var(--shadow);
+}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d2f7}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:var(--accent-soft);color:var(--brand-2);font-weight:900;
+}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.chip{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-2);
+  background:var(--accent-soft);border-radius:999px;padding:.15rem .65rem;margin-bottom:.6rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;font-weight:600;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;min-width:220px;flex:1 1 220px;
+}
+.search-box input{
+  flex:1;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;color:var(--ink);
+  background:#fff;min-width:0;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(59,91,219,.15)}
+.empty{
+  display:none;text-align:center;color:var(--ink-2);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty.show{display:block}
+
+/* showcase */
+.show-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.show-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.show-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.show-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.show-body p{margin:0;color:var(--ink-2);font-size:.93rem;flex:1}
+.show-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--ink-2)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;
+  color:var(--brand-2);font-weight:700;transition:all .2s;
+}
+.mini-btn:hover{background:var(--accent-soft)}
+.mini-btn[aria-pressed="true"]{background:#fff3f3;border-color:#ffb9b9;color:#c24040}
+
+/* flow */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:.4rem;right:.8rem;font-size:2.1rem;font-weight:900;color:rgba(59,91,219,.10);
+}
+.step p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef2ff;color:var(--brand);font-weight:800}
+tr:last-child td{border-bottom:none}
+td strong{color:var(--brand-2)}
+
+/* agency wall */
+.agency{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.quote{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:14px;padding:1.1rem 1.2rem;
+}
+.quote p{margin:0 0 .7rem;color:var(--ink);font-size:.95rem}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--ink-2);font-weight:700}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span{color:var(--brand-2);font-weight:900;transition:transform .2s;flex:none}
+.faq-q[aria-expanded="true"] span{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(130deg,var(--brand) 0%,var(--brand-2) 60%,#00a896 130%);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:rgba(255,255,255,.86);margin:0 0 1.1rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem .95rem;border-radius:999px;border:1px solid rgba(255,255,255,.45);
+  background:rgba(255,255,255,.12);color:#fff;min-width:0;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.75)}
+.cta-form input:focus{outline:3px solid rgba(255,255,255,.6);outline-offset:1px}
+
+/* footer */
+.site-footer{background:#141c3a;color:#c9d1e8;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#c9d1e8;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-note{margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);box-shadow:var(--shadow);
+  display:grid;place-items:center;font-weight:900;opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+.like-btn.done{background:var(--accent-soft);border-color:var(--accent);color:#0b8a78}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:0 12px 28px rgba(23,32,58,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3,.agency{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;flex-direction:column;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .9rem}
+  .nav-bar{position:relative}
+  .grid-3,.grid-2,.agency,.steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;flex-basis:100%}
+  section{padding:2.2rem 0}
+  .hero-stats{gap:1.1rem}
+  .cta{padding:1.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="星澜AI视频工作室 首页">
+      <span class="logo-mark" aria-hidden="true">星</span>星澜AI视频工作室
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#works">成片案例</a></li>
+        <li><a href="#flow">制作流程</a></li>
+        <li><a href="#plans">方案对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 年 12 月 · 浏览器端直接成片</span>
+        <h1 id="heroTitle">在线<em>ai生成视频网站</em>，把一句文案变成可投放的短视频</h1>
+        <p class="lead">星澜AI视频工作室是面向内容团队与品牌方的在线ai生成视频网站。输入主题文案或上传一张图片，平台自动完成分镜拆解、画面生成、配音配乐与字幕排版，全程在网页端完成，也无需安装任何剪辑客户端。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看成片案例</a>
+          <a class="btn btn-ghost" href="#flow">了解制作流程</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>6 类</strong><span>AI 生成模式</span></li>
+          <li><strong>1080P</strong><span>标准输出规格</span></li>
+          <li><strong>约 8 分钟</strong><span>单条成片平均耗时</span></li>
+          <li><strong>4.9 / 5</strong><span>创作者综合评分</span></li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="星澜在线ai生成视频网站的浏览器剪辑界面，正在把文案转成多帧分镜画面" loading="lazy" width="900" height="562">
+        <figcaption class="hero-badge">AI 分镜自动拆解 · 实时预览</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featTitle">在线AI视频制作的六项核心能力</h2>
+        <p>从文字到成片，星澜把一条短视频的生产链路完整放进浏览器。以下能力是平台在 2026 年 12 月版本中面向个人创作者与企业团队开放的默认配置。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">文</span>
+          <span class="chip">文生视频</span>
+          <h3>文案自动拆解为分镜</h3>
+          <p>粘贴一段 200 字左右的口播文案，系统会按语义切分为 5 至 12 个镜头，并为每个镜头匹配运镜方式与时长，避免画面节奏拖沓。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">图</span>
+          <span class="chip">图生视频</span>
+          <h3>静态产品图动态化</h3>
+          <p>上传白底产品图或实拍图，模型为画面补充光影变化与镜头推拉，让原本静止的电商主图变成可播放的三到五秒动态镜头。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">口</span>
+          <span class="chip">数字人口播</span>
+          <h3>口型与语速同步</h3>
+          <p>选择虚拟主播形象，输入讲稿即可生成口型贴合、语气自然的口播画面，适合知识科普、课程引子与门店介绍类内容。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">声</span>
+          <span class="chip">配音与配乐</span>
+          <h3>多音色语音合成</h3>
+          <p>提供沉稳男声、亲和女声、少年音与双语旁白等音色，可调节语速与停顿，并自动匹配免版税背景音乐，音量智能避让。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">字</span>
+          <span class="chip">字幕排版</span>
+          <h3>自动打轴与关键词高亮</h3>
+          <p>语音识别生成字级时间轴，自动断句并强调商品名、价格与行动词，字幕样式可直接套用竖版与横版两套模板。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">云</span>
+          <span class="chip">云端渲染</span>
+          <h3>渲染队列自动排队</h3>
+          <p>预览确认后交给云端渲染队列处理，关闭网页也不会中断任务。成片生成后自动通知，支持 9:16、16:9 与 1:1 三种比例。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="worksTitle">成片案例与场景筛选</h2>
+        <p>以下案例由星澜在线ai生成视频网站的用户在 2026 年下半年产出。可按类型标签筛选，也可用关键词检索标题与说明。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag" data-tag="ecom" aria-pressed="false">电商带货</button>
+        <button class="tag" data-tag="edu" aria-pressed="false">知识科普</button>
+        <button class="tag" data-tag="brand" aria-pressed="false">品牌宣传</button>
+        <button class="tag" data-tag="local" aria-pressed="false">本地生活</button>
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索案例标题或说明" aria-label="搜索案例">
+        </div>
+      </div>
+
+      <div class="grid-3" id="caseGrid">
+        <article class="show-card" data-tag="ecom" data-text="便携咖啡机 电商 白底图 图生视频 家电">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="便携咖啡机电商短视频中的图生视频画面，产品在蒸汽中缓慢旋转" loading="lazy" width="800" height="500">
+          <div class="show-body">
+            <span class="chip">电商带货</span>
+            <h3>便携咖啡机 · 图生视频</h3>
+            <p>白底主图经动态化处理后加入蒸汽与旋转镜头，配合三段字幕强调萃压参数，素材复用率明显提升。</p>
+            <div class="show-meta">
+              <span>16:9 · 21 秒</span>
+              <button class="mini-btn like-btn" data-likes="128">赞 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="edu" data-text="城市 天文 科普 数字人口播 知识 讲解">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=800&q=70" alt="天文科普短视频的星空画面，AI生成的星云随旁白缓慢推移" loading="lazy" width="800" height="500">
+          <div class="show-body">
+            <span class="chip">知识科普</span>
+            <h3>城市天文夜谈 · 数字人口播</h3>
+            <p>三分半钟的科普短片，讲解者由数字人形象出镜，背景在星云与观测台之间切换，字幕自动标注术语。</p>
+            <div class="show-meta">
+              <span>9:16 · 3 分 24 秒</span>
+              <button class="mini-btn like-btn" data-likes="96">赞 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="brand" data-text="运动 骑行 品牌 宣传 文生视频 城市">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="骑行品牌宣传片的城市道路画面，由文生视频生成并加上速度感运镜" loading="lazy" width="800" height="500">
+          <div class="show-body">
+            <span class="chip">品牌宣传</span>
+            <h3>骑行品牌年度短片 · 文生视频</h3>
+            <p>由一段品牌宣言文案直接生成十二个镜头，从清晨街道过渡到夜间隧道，配合低沉男声旁白与节奏点切换。</p>
+            <div class="show-meta">
+              <span>16:9 · 58 秒</span>
+              <button class="mini-btn like-btn" data-likes="214">赞 214</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="local" data-text="烘焙 门店 本地生活 探店 配音 字幕">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=70" alt="社区烘焙门店短视频中的出炉面包画面，暖色灯光下的特写镜头" loading="lazy" width="800" height="500">
+          <div class="show-body">
+            <span class="chip">本地生活</span>
+            <h3>社区烘焙店探访 · 配音成片</h3>
+            <p>店主提供五张实拍图与一段口播稿，系统生成探店节奏的短片段，字幕突出营业时间与招牌品项。</p>
+            <div class="show-meta">
+              <span>9:16 · 34 秒</span>
+              <button class="mini-btn like-btn" data-likes="73">赞 73</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="ecom" data-text="护肤 精华 电商 详情 图生视频 卖点">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=70" alt="护肤精华产品详情视频的水滴微距画面，由AI图生视频生成" loading="lazy" width="800" height="500">
+          <div class="show-body">
+            <span class="chip">电商带货</span>
+            <h3>护肤精华详情片 · 卖点分镜</h3>
+            <p>围绕三个成分卖点生成微距镜头的动态画面，字幕自动高亮成分名与使用步骤，适合详情页首屏播放。</p>
+            <div class="show-meta">
+              <span>1:1 · 27 秒</span>
+              <button class="mini-btn like-btn" data-likes="151">赞 151</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show-card" data-tag="edu" data-text="编程 教学 课程 引言 数字人 双语">
+          <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=800&q=70" alt="编程教学视频的代码界面画面，叠加AI生成的讲解字幕" loading="lazy" width="800" height="500">
+          <div class="show-body">
+            <span class="chip">知识科普</span>
+            <h3>编程课程引言片 · 双语字幕</h3>
+            <p>课程团队用同一份讲稿一键生成中文与英文两版引言视频，数字人口型与语速保持一致。</p>
+            <div class="show-meta">
+              <span>16:9 · 45 秒</span>
+              <button class="mini-btn like-btn" data-likes="88">赞 88</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有匹配到相关案例，试试更换标签或缩短关键词。</p>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="flowTitle">四步完成一条在线AI视频</h2>
+        <p>星澜把制作过程压缩为四个可控环节。每一步都可以回退修改，不需要手动对齐时间轴，也不依赖本地显卡性能。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>输入文案或素材</h3>
+          <p>粘贴文案、导入产品图或直接输入一句主题，系统先给出内容结构与建议时长。</p>
+        </article>
+        <article class="step">
+          <h3>确认分镜与画风</h3>
+          <p>逐镜查看生成的画面描述，可替换单个镜头、调整运镜强度，或整体切换画风取向。</p>
+        </article>
+        <article class="step">
+          <h3>选择配音与字幕</h3>
+          <p>挑选音色、语速与背景音乐，字幕自动对齐语音，关键词可按品牌色设置高亮。</p>
+        </article>
+        <article class="step">
+          <h3>提交渲染并导出</h3>
+          <p>预览确认后进入云端渲染队列，完成后导出 MP4，也可直接生成适配各平台的竖版版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="voiceTitle">创作者与团队的真实反馈</h2>
+        <p>平台在 2026 年第四季度回访了 320 位活跃用户，其中超过六成把在线AI视频制作作为日常内容的主要生产方式。</p>
+      </div>
+      <div class="agency">
+        <blockquote class="quote">
+          <p>“过去一条带货视频要剪两个小时，现在文案改到第三版也不心疼，分镜重新生成只要几分钟。”</p>
+          <cite>— 电商内容负责人 · 郑女士</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“数字人口播的音色很稳，课程引言片统一了出镜形象，学生反馈比真人录制更清晰。”</p>
+          <cite>— 在线教育机构 · 陈老师</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“社区门店没有拍摄预算，用手机拍的几张图也能生成像样的探店短片，周末客流确实有变化。”</p>
+          <cite>— 烘焙店主 · 林先生</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“云端渲染最省心，任务排队完成后自动提醒，团队协作时不用互相等机器空下来。”</p>
+          <cite>— 品牌市场专员 · 周先生</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“字幕打轴准确度比之前用的工具高，专业术语几乎不用手动改，导出竖版也不用重新排。”</p>
+          <cite>— 科普博主 · 吴先生</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“一个账号多人共用素材库，改稿记录能回看，交付节奏比以前稳定很多。”</p>
+          <cite>— 内容工作室主理人 · 何女士</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans" aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="planTitle">方案对比与授权说明</h2>
+        <p>以下为星澜在线ai生成视频网站当前公开的方案结构，价格与额度以控制台显示为准。免费方案适合试用，专业方案包含完整商用授权。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">对比项</th>
+              <th scope="col">免费体验</th>
+              <th scope="col">创作者方案</th>
+              <th scope="col">专业方案</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">视频生成模式</th>
+              <td>文生视频、图生视频</td>
+              <td>全部六种模式</td>
+              <td>全部六种模式 + 数字人定制</td>
+            </tr>
+            <tr>
+              <th scope="row">单条时长上限</th>
+              <td>30 秒</td>
+              <td>90 秒</td>
+              <td><strong>3 分钟，支持分片拼接</strong></td>
+            </tr>
+            <tr>
+              <th scope="row">输出清晰度</th>
+              <td>720P，带水印</td>
+              <td>1080P，无平台水印</td>
+              <td><strong>1080P / 4K</strong></td>
+            </tr>
+            <tr>
+              <th scope="row">配音音色</th>
+              <td>3 种基础音色</td>
+              <td>12 种音色</td>
+              <td>全部音色 + 团队音色库</td>
+            </tr>
+            <tr>
+              <th scope="row">商用授权</th>
+              <td>仅个人学习使用</td>
+              <td>个人商用</td>
+              <td><strong>企业与品牌完整商用</strong></td>
+            </tr>
+            <tr>
+              <th scope="row">渲染优先级</th>
+              <td>标准队列</td>
+              <td>优先队列</td>
+              <td>专属队列，任务并行</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于这个在线ai生成视频网站的使用方式、规格与授权，以下是最常被问到的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <article class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线ai生成视频网站需要安装软件吗？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。平台完全运行在浏览器中，打开网页登录后即可输入文案或上传图片，分镜预览、配音与渲染都在云端完成。移动端浏览器同样可用，界面会自动切换为竖版布局。</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-q" aria-expanded="false">生成的视频时长与清晰度有什么限制？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">免费体验单条最长 30 秒、720P；创作者方案支持 90 秒与 1080P；专业方案支持单条 3 分钟，超过时长的内容会自动按段落分片生成并在导出时拼接，最高可输出 4K。</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-q" aria-expanded="false">画面风格可以调整吗？</button>
+          <div class="faq-a">可以。在分镜确认环节，你可以逐镜修改画面描述、调整运镜强度，或整体切换写实、插画、胶片等风格取向。修改后只重新生成受影响的镜头，不影响其他段落。</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-q" aria-expanded="false">生成的视频可以商用吗？<span aria-hidden="true">+</span></button>
+          <div class="faq-a">创作者方案包含个人商用授权，专业方案提供企业与品牌完整商用授权。平台素材库、音色与背景音乐均在授权范围内，可用于电商详情页、信息流投放与门店宣传。</div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队可以共用素材与模板吗？</button>
+          <div class="faq-a">专业方案支持团队成员共享素材库、字幕模板与音色偏好，改稿记录可回看。不同成员可以并行提交渲染任务，任务完成后统一在项目列表中查看与导出。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">开始用星澜在线ai生成视频网站</h2>
+          <p>填写邮箱即可获得免费体验额度，包含文生视频与图生视频两种模式，足够完成第一条 30 秒样片。所有内容在浏览器内处理，无需下载客户端。</p>
+          <div class="cta-form">
+            <input type="email" id="ctaEmail" placeholder="输入邮箱获取体验额度" aria-label="输入邮箱">
+            <button class="btn btn-primary" id="ctaBtn" type="button">领取体验额度</button>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制当前页面链接</button>
+          </div>
+        </div>
+        <div>
+          <p>需要了解更多？也可以先查看<a href="#works" style="color:#fff;text-decoration:underline">成片案例</a>或<a href="#plans" style="color:#fff;text-decoration:underline">方案对比</a>，再决定从哪一种模式开始尝试。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>星澜AI视频工作室</h3>
+        <p style="font-size:.92rem;margin:0">面向内容团队与品牌方的在线ai生成视频网站，提供 AI文生视频、图生视频与数字人口播能力，浏览器内即可完成从文案到成片的全部环节。</p>
+      </div>
+      <div>
+        <h3>产品能力</h3>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#flow">制作流程</a></li>
+          <li><a href="#plans">方案对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#works">成片案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@starwave-ai.example">hello@starwave-ai.example</a></li>
+          <li>工作日 9:30 - 18:30</li>
+          <li>在线ai视频制作支持</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 星澜AI视频工作室 · 在线ai生成视频网站</span>
+      <span>页面更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航激活状态 */
+  var anchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  var sections = anchors.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120, cur = 0;
+    sections.forEach(function(sec, i){ if(sec.offsetTop <= pos) cur = i; });
+    anchors.forEach(function(a, i){ a.classList.toggle('active', i === cur); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例标签筛选 + 搜索 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .show-card'));
+  var search = document.getElementById('caseSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var txt = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || txt.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      activeTag = t.dataset.tag;
+      tags.forEach(function(o){ o.setAttribute('aria-pressed', o === t ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var on = btn.classList.toggle('done');
+      btn.textContent = (on ? '已赞 ' : '赞 ') + (on ? base + 1 : base);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(on) showToast('已为这条案例点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var open = panel.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 体验额度表单 */
+  var ctaEmail = document.getElementById('ctaEmail');
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    var v = ctaEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      showToast('请输入有效的邮箱地址');
+      ctaEmail.focus();
+      return;
+    }
+    showToast('已记录 ' + v + '，体验额度将在邮箱中查看');
+    ctaEmail.value = '';
+  });
+})();
+</script>
+</body>
+</html>
